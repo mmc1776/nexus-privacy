@@ -360,3 +360,27 @@ kbd { font-family: var(--serif); font-size: .88em; padding: 1px 7px; border: 1px
 .card-grid a.hero-card { display: grid; grid-template-columns: 72px minmax(0, 1fr); grid-template-rows: auto 1fr; column-gap: 14px; align-items: start; padding: 10px 14px 10px 10px; }
 .card-grid a.hero-card img { grid-row: 1 / span 2; width: 72px; height: 90px; object-fit: cover; border: 1px solid #241f18; background: #080706; }
 .card-grid a.hero-card strong { align-self: end; margin-top: 18px; }
+
+/* ---------- Combat: status effects ---------- */
+.status-index { font-size: .94rem; color: var(--dust); line-height: 1.9; }
+.status-group { margin-top: 2rem; color: var(--gold); font-size: .86rem; letter-spacing: .22em; text-transform: uppercase; }
+.statuses { list-style: none; margin: 0 0 1.6rem; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 10px; }
+.prose ul.statuses { padding-left: 0; }
+.status { --tone: var(--gold-deep); padding: 14px 16px 12px; background: linear-gradient(180deg, #120f0c, #090806); border: 1px solid #241f18; border-top: 2px solid var(--tone); scroll-margin-top: 90px; }
+.status-cc .status { --tone: var(--blood); }
+.status-debuff .status { --tone: var(--gold-deep); }
+.status-buff .status { --tone: var(--nexus-deep); border-top-color: #2f8f8c; }
+.status h3 { font-size: 1.12rem; margin: 0 0 .25em; color: var(--bone); }
+.status > p { margin: 0 0 .6em; color: var(--ash); font-size: .98rem; }
+.status dl { margin: 0; }
+.status dl div { padding: .45em 0 0; border-top: 1px solid #1d1913; margin-top: .45em; }
+.status dt { font-size: .7rem; letter-spacing: .2em; text-transform: uppercase; color: var(--dust); }
+.status dd { margin: .15em 0 0; color: var(--ash); font-size: .94rem; }
+.status dd ul { margin: 0; padding-left: 1.1em; }
+.status dd li { margin: .1em 0; }
+@media (max-width: 520px) { .statuses { grid-template-columns: 1fr; } }
+.talent-cols { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin: 0 0 1.6rem; }
+@media (max-width: 900px) { .talent-cols { grid-template-columns: 1fr; } }
+.talent-cols > div { padding: 14px 16px; border: 1px solid #241f18; border-top: 2px solid var(--accent); background: #0c0a08; }
+.talent-cols h3 { margin: 0 0 .4em; font-size: 1.05rem; color: var(--accent); }
+.talent-cols ul { margin: 0; padding-left: 1.1em; color: var(--ash); font-size: .94rem; }

@@ -35,7 +35,7 @@
 <p class="crumbs"><a href="index.html">Wiki</a> / Map</p>
 <h1>Map</h1>
 <p class="lede">Reading the map, giving orders from it, signaling your allies, and the ground worth fighting over.</p>
-<p>Jump to: <a href="#open">Opening the map</a> &middot; <a href="#move">Moving around the map</a> &middot; <a href="#orders">Giving orders</a> &middot; <a href="#allies">Talking to allies</a> &middot; <a href="#shows">What the map shows</a> &middot; <a href="#territory">Territory</a> &middot; <a href="#lanes">Speed lanes</a> &middot; <a href="#terrain">Ground you cannot cross</a></p>
+<p>Jump to: <a href="#open">Opening the map</a> &middot; <a href="#move">Moving around the map</a> &middot; <a href="#orders">Giving orders</a> &middot; <a href="#allies">Talking to allies</a> &middot; <a href="#shows">What the map shows</a> &middot; <a href="#territory">Territory</a> &middot; <a href="#lanes">Speed lanes</a> &middot; <a href="#teleport">Teleport</a> &middot; <a href="#terrain">Ground you cannot cross</a></p>
 <p>Keys below are the defaults. Every key can be changed in Options.</p>
 
 <h2 id="open">Opening the map</h2>
@@ -140,6 +140,7 @@
 <li>Sight of the whole camp.</li>
 <li>A one-time XP reward for your hero, if your hero was inside or your squad took it.</li>
 <li>One end of a <a href="#lanes">speed lane</a>.</li>
+<li>A place your hero can <a href="#teleport">teleport</a> to and from.</li>
 </ul>
 <p>A rival can take a claimed camp the same way: by holding it for 12 seconds with none of your forces inside. Your buildings in a lost camp go dormant and stop working. A camp with a living headquarters in it cannot change hands until that headquarters is destroyed. The open fourth corner, where nobody starts, is a camp with a large build grid.</p>
 
@@ -165,6 +166,23 @@
 </ul>
 <p>Lanes are drawn on both maps as roads in their holder's color. An enemy lane appears, thinner, once your map shows both of its end camps as theirs, and your lane pulses while one of its camps is being captured. While your hero is riding a lane, a <strong>LANE x2</strong> marker shows on screen.</p>
 <p>Speed lanes are part of Skirmish and Co-op. The other game modes do not have them.</p>
+
+<h2 id="teleport">Teleport</h2>
+<p>A hero can teleport to any camp its team holds. It works like Recall, but you choose where you land, so you can answer an attack across the map or reach an ally in trouble in seconds.</p>
+<ol>
+<li><strong>Stand on claimed land.</strong> Your hero must be at your home base, at an ally's home base, or inside a camp your team has claimed. Anywhere else you are told: "You must be on claimed land."</li>
+<li><strong>Open the map and press TELEPORT.</strong> The button is in the bottom left corner of the map. The map zooms out to show the whole battlefield and marks every place you can go.</li>
+<li><strong>Pick a destination.</strong> You can go to your own home base or to any camp held by you or an ally, the Rebel base included. An ally's home base is not a destination. Click empty map, or cancel, to back out.</li>
+<li><strong>Confirm.</strong> If confirmations are on in the options, answer YES. Your hero channels exactly as for Recall, then appears at the flag of the camp you chose.</li>
+</ol>
+<ul>
+<li><strong>One cooldown with Recall.</strong> Teleport and Recall share the same 1 minute cooldown: use either and both wait. While it runs, the button counts down.</li>
+<li><strong>Same rules as Recall.</strong> Taking damage during the channel cancels it, and anything that stops a Recall stops a teleport.</li>
+<li><strong>The camp must still be yours.</strong> A camp under attack is a valid destination, but if it changes hands before the channel ends, your hero stays where it is.</li>
+<li><strong>Heroes only.</strong> Soldiers and other units do not teleport.</li>
+<li><strong>The computer uses it too.</strong> Computer heroes teleport to defend a camp under attack and to join their army. On Hard and Apocalypse they also claim unused camps near their target to use as landing points, so guard and wall off the camps close to your base.</li>
+</ul>
+<p>Teleport is part of every game mode that has camps to claim and allows Recall. Backyard Brawl and Going Rogue do not have it.</p>
 
 <h2 id="terrain">Ground you cannot cross</h2>
 <ul>
